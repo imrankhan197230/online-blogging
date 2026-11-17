@@ -1,0 +1,25 @@
+# Local configuration
+require/config.local.php
+
+# Environment files
+.env
+.env.*
+
+# User uploads
+Images/*
+!Images/.htaccess
+!Images/.gitkeep
+
+# Private database dumps (never publish real data)
+Online_Blogging_Application/*.sql
+!Online_Blogging_Application/migration_password_reset.sql
+
+# Local Claude settings
+.claude/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
